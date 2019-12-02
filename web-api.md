@@ -1,10 +1,20 @@
 ## 总览
 
-## s
+接口统一格式
+
+```json5
+{
+    "data": "",
+    "message": "success",
+    "code": 1
+}
+```
+
+## netease 对外接口
 
 ### 1. 获取音乐链接
 
-> http://127.0.0.1:8888/netease/song/1379444316/url
+> {host}:{port}/netease/song/1379444316/url
 
 ```json5
 {
@@ -30,7 +40,7 @@
 
 ### 2. 歌词
 
-> 127.0.0.1:8888/netease/song/1379444316/lyric
+> {host}:{port}/netease/song/1379444316/lyric
 
 ```json5
 {
@@ -56,7 +66,7 @@
 
 ### 3. 音乐详情
 
-> http://127.0.0.1:8888/netease/song/1379444316/detail
+> {host}:{port}/netease/song/1379444316/detail
 
 响应示例
 
