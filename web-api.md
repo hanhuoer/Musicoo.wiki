@@ -84,23 +84,23 @@ song_detail()
 
 ```json5
 {
-    "data": {
-        "id": 1379444316,
-        "name": null,
-        "artist": null,
-        "url": "http://m10.music.126.net/20191202154231/5565a92c6ca8a4c8a8473f0fe570c729/yyaac/0e0f/045c/550e/9e24743f95364629593cbda431e7e896.m4a",
-        "duration": null,
-        "lyrics": null,
-        "picture_url": null,
-        "album": {
-            "id": null,
-            "name": null,
-            "artist": null,
-            "picture_url": null
-        }
-    },
-    "message": "success.",
-    "code": 1
+	"data": {
+		"id": 1379444316,
+		"name": "差不多姑娘",
+		"artist": null,
+		"url": null,
+		"duration": 230008,
+		"lyric": null,
+		"picture_url": "http://p1.music.126.net/9K3XB_8nwqQwbWdt-Suj-w==/109951164231366714.jpg",
+		"album": {
+			"id": null,
+			"name": null,
+			"artist": null,
+			"picture_url": null
+		}
+	},
+	"message": "success",
+	"code": 1
 }
 ```
 
