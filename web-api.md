@@ -87,16 +87,16 @@ song_detail()
 	"data": {
 		"id": 1379444316,
 		"name": "差不多姑娘",
-		"artist": null,
+		"artist": "G.E.M.邓紫棋",
 		"url": null,
 		"duration": 230008,
 		"lyric": null,
-		"picture_url": "http://p1.music.126.net/9K3XB_8nwqQwbWdt-Suj-w==/109951164231366714.jpg",
+		"picture_url": "http://p2.music.126.net/9K3XB_8nwqQwbWdt-Suj-w==/109951164231366714.jpg",
 		"album": {
-			"id": null,
-			"name": null,
-			"artist": null,
-			"picture_url": null
+			"id": 80536158,
+			"name": "差不多姑娘",
+			"artist": "G.E.M.邓紫棋",
+			"picture_url": "http://p2.music.126.net/9K3XB_8nwqQwbWdt-Suj-w==/109951164231366714.jpg"
 		}
 	},
 	"message": "success",
