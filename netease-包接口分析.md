@@ -189,3 +189,95 @@ song_lyrics()
 	'code': 200
 }
 ```
+
+#### 4. 音乐详情
+
+songs_detail()
+
+响应示例
+
+```json5
+{
+	'songs': [{
+		'name': '差不多姑娘',
+		'id': 1379444316,
+		'pst': 0,
+		't': 0,
+		'ar': [{
+			'id': 7763,
+			'name': 'G.E.M.邓紫棋',
+			'tns': [],
+			'alias': []
+		}],
+		'alia': [],
+		'pop': 100.0,
+		'st': 0,
+		'rt': '',
+		'fee': 0,
+		'v': 7,
+		'crbt': null,
+		'cf': '',
+		'al': {
+			'id': 80536158,
+			'name': '差不多姑娘',
+			'picUrl': 'http://p1.music.126.net/9K3XB_8nwqQwbWdt-Suj-w==/109951164231366714.jpg',
+			'tns': [],
+			'pic_str': '109951164231366714',
+			'pic': 109951164231366714
+		},
+		'dt': 230008,
+		'h': {
+			'br': 320000,
+			'fid': 0,
+			'size': 9202460,
+			'vd': -39996.0
+		},
+		'm': {
+			'br': 192000,
+			'fid': 0,
+			'size': 5521493,
+			'vd': -37471.0
+		},
+		'l': {
+			'br': 128000,
+			'fid': 0,
+			'size': 3681010,
+			'vd': -35861.0
+		},
+		'a': null,
+		'cd': '01',
+		'no': 1,
+		'rtUrl': null,
+		'ftype': 0,
+		'rtUrls': [],
+		'djId': 0,
+		'copyright': 0,
+		's_id': 0,
+		'mark': 16,
+		'mst': 9,
+		'cp': 1416446,
+		'mv': 10880291,
+		'rtype': 0,
+		'rurl': null,
+		'publishTime': 0
+	}],
+	'privileges': [{
+		'id': 1379444316,
+		'fee': 0,
+		'payed': 0,
+		'st': 0,
+		'pl': 320000,
+		'dl': 0,
+		'sp': 7,
+		'cp': 1,
+		'subp': 1,
+		'cs': false,
+		'maxbr': 320000,
+		'fl': 999000,
+		'toast': false,
+		'flag': 0,
+		'preSell': false
+	}],
+	'code': 200
+}
+```
